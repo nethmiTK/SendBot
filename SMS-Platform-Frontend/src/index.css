@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mobile responsive form elements */
+@layer components {
+  .form-group {
+    @apply mb-3 md:mb-4;
+  }
+  
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+  
+  .form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-sm;
+  }
+  
+  .form-input-error {
+    @apply border-red-500 focus:ring-red-500 focus:border-red-500;
+  }
+  
+  .form-error {
+    @apply mt-1 text-xs text-red-500;
+  }
+  
+  /* Mobile-specific form styles */
+  @media (max-width: 640px) {
+    .form-input {
+      @apply text-base py-2.5; /* Slightly larger on mobile for better touch targets */
+    }
+  }
+  
+  .btn {
+    @apply inline-flex items-center justify-center px-3 py-1.5 sm:px-4 sm:py-2 border border-transparent rounded-md shadow-sm text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 transition-colors;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-500;
+  }
+  
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden;
+  }
+  
+  .card-header {
+    @apply px-3 py-2 md:px-4 md:py-3 bg-gray-50 border-b border-gray-200;
+  }
+  
+  /* Mobile responsive utilities */
+  .mobile-full-width {
+    @apply w-full sm:w-auto;
+  }
+  
+  .mobile-stack {
+    @apply flex flex-col sm:flex-row gap-2;
+  }
+  
+  .mobile-text-center {
+    @apply text-center sm:text-left;
+  }
+  
+  .card-body {
+    @apply p-4;
+  }
+  
+  /* Make tables responsive */
+  .table-responsive {
+    @apply w-full overflow-x-auto;
+  }
+  
+  /* Mobile navigation styles */
+  .mobile-nav-item {
+    @apply flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100;
+  }
+}
+
+/* Media query for mobile devices */
+@media (max-width: 640px) {
+  input, select, textarea {
+    font-size: 16px !important; /* Prevents iOS zoom on focus */
+  }
+}
+
+@layer base {
+  body {
+    @apply font-poppins;
+  }
+}
